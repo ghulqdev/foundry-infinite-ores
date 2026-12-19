@@ -1,0 +1,28 @@
+TerrainBlockType:
+  _base_xenoferrite:
+    averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_technum:
+    averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_ignium:
+    averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_mineral_rock:
+    averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_oreveinmineable_xf:
+    oreVeinMineable_averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_oreveinmineable_te:
+    oreVeinMineable_averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_oreveinmineable_ignium:
+    oreVeinMineable_averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_oreveinmineable_telluxite:
+    oreVeinMineable_averageYield: 1000000
+    rmd_totalYield: 1000000
+  _base_oreveinmineable_mineral_rock:
+    oreVeinMineable_averageYield: 1000000
+    rmd_totalYield: 1000000
